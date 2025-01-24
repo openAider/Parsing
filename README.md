@@ -1,11 +1,11 @@
-# Virtual-Eye
+# ZMK
 B M E
 
 App ana programda çalışıp resim analizi yapacak olan sınıfı barındıran dosyadır. Bu sınıf kullanılarak gerekli işlemler gerçekleştirilecektir. Sadece kaynak kodu ve çalışma şeklini barındırmaktadır. İmplementasyon için bu dosya değil, sadece içerisindeki kodlar kullanılacaktır.
 
 ### Github nasıl kullanılır?
 
-- Github dosyalarının bulunduğu konuma repo denir. Bu projenin reposu budur: github.com/emrahtema/Virtual-Eyes
+- Github dosyalarının bulunduğu konuma repo denir. Bu projenin reposu budur: github.com/emrahtema/ZMK
 - Bu repo ile ortak çalışma yapmak istiyorsanız repo üzerindeyken sağ yukarıda bulunan 'Fork' butonuna basmalısınız. Bu işlem bu reponun aynısını kendi Github hesabınıza kopyalayacaktır.
 - Bu repo master reposudur. Sizin hesaplarınıza kopyalanan repo ise masterin kopyasıdır. Master'de yapılan değişiklikler sizin repolarınızda görünmez. Sizin yaptığınız değişiklikler de bu repoya işlenmez.
 - Repoya katkıda bulunmak istediğiniz zaman, kod güncellemesi, dosya eklemek vb gibi işlemlerde her zaman ilk olarak master reposunu bilgisayarınıza indirin ve o dosyalar üzerinde çalışın.
