@@ -1,4 +1,4 @@
-# AndroidAppDebug
+# fiji
 B M E
 
 App ana programda çalışıp resim analizi yapacak olan sınıfı barındıran dosyadır. Bu sınıf kullanılarak gerekli işlemler gerçekleştirilecektir. Sadece kaynak kodu ve çalışma şeklini barındırmaktadır. İmplementasyon için bu dosya değil, sadece içerisindeki kodlar kullanılacaktır.
